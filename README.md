@@ -1,6 +1,15 @@
-MI REPO
-## Headers
+ANÁLISIS WEBSTORY
+# HAPPY MAP
 
-# This is a Heading h1
-## This is a Heading h2
-###### This is a Heading h6
+#### Este estudio nace a partir de las siguientes preguntas: ¿Qué te ha hecho feliz en las últimas 24 horas? y ¿Qué hay de los últimos tres meses? A partir de esta interrogante sobre la experiencia cotidiana e histórica del bienestar, la webstory plantea una investigación cartográfica sobre las emociones humanas. Para ello, se encuestó a una muestra diversa de 10.000 personas que abarca una amplia representatividad demográfica: hombres y mujeres de edades comprendidas desde menos de 20 años hasta más de 70, con diferentes estados civiles (casadas, solteras, divorciadas), con o sin hijos, y provenientes de diversos países.
+#### Esta investigación representa los datos a través de un mapa bidimensional interactivo, dónde el eje vertical (Norte - Sur), clasifica la experiencia según el nivel de estímulo o gratificación, situando en el Norte los estímulos inmediatos y en el Sur los de largo plazo. En el eje Horizontal (Oeste - Este), se mide el nivel de agencia o control personal sobre el evento, desplazándose de izquierda a derecha desde momentos imprevistos o de menor control hasta situaciones donde la persona tuvo un rol activo.
+#### A lo largo del avance expositivo, la investigación revela que los jóvenes actuales reportan niveles de felicidad significativamente menores en comparación con épocas pasadas para ese mismo grupo etario. El estudio ofrece dos explicaciones clave sobre este fenómeno: 
+#### Deterioro de las relaciones interpersonales: El avance acelerado de la tecnología y el cambio en las dinámicas digitales han obstaculizado la formación de vínculos sociales profundos y significativos, los cuales históricamente han sido señalados por la psicología y la sociología como el pilar fundamental para una vida saludable y plena. 
+#### Inestabilidad socioeconómica: Factores estructurales como la dificultad para alcanzar la estabilidad económica o acceder a mayores ingresos impactan de manera directa en las aspiraciones de la juventud.
+#### Por ello, el mapa se percibe como una cápsula del tiempo y un refugio visual, un vistazo íntimo a los momentos preciados que sostienen a las personas en medio de una época compleja.
+#### Pasando ahora a la narrativa de la webstory, esta se destaca por el uso del scrollytelling (narración guiada a través del desplazamiento horizontal/vertical), la cual puede ser dividida en tres momentos estratégicos:
+####    - Fase de inmersión: Comienza con la apelación directa al usuario mediante las dos preguntas iniciales. Esto establece una conexión empática e invita a la introspección antes de mostrar cualquier cifra.
+####    - Fase de explicación teórica: La narración toma de la mano al usuario para explicar las reglas del mapa (los ejes cartesiano-emocionales). Muestra ejemplos concretos y despliega progresivamente la tesis del estudio (la brecha de felicidad generacional y el impacto tecnológico/económico).
+####    - Fase de exploración libre: Una vez explicada la investigación, la narrativa cambia de un formato lineal a uno abierto. El usuario recupera el control total para navegar libremente por el mapa, activar filtros por edad, género, país o estado civil, y explorar testimonios individuales en formato de burbujas de diálogo. La presencia de enlaces hacia la investigación completa dentro de la interfaz permite complementar y verificar la metodología sin romper el flujo de la experiencia.
+### Finalmente, Happy Map de The Pudding demuestra cómo el diseño interactivo y la investigación social pueden fusionarse para comunicar hallazgos profundos sobre la condición humana. Su narrativa progresiva, sumada a una interfaz visualmente limpia y una sólida base metodológica, convierte a este estudio en una herramienta no solo informativa, sino profundamente reflexiva sobre lo que significa buscar la felicidad en el mundo contemporáneo
+Aquí la webstory [Happy Map](https://pudding.cool/2026/02/happy-map/).
